@@ -1,0 +1,2 @@
+# tuncraftsmp.github.io
+server
